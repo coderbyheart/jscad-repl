@@ -25,7 +25,7 @@
     "prepare": "husky && case \"$npm_command\" in install|ci) check-node-version --package ;; esac"
   },
   "dependencies": {
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/config-conventional": "21.3.0",
     "@jscad/core": "2.6.15",
     "@jscad/modeling": "2.13.0",
     "@jscad/regl-renderer": "2.6.15",
@@ -37,7 +37,7 @@
   "devDependencies": {
     "@types/node": "26.6.11",
     "check-node-version": "4.2.1",
-    "commitlint": "21.2.4",
+    "commitlint": "21.3.0",
     "handlebars": "4.7.10",
     "husky": "9.1.7",
     "oxfmt": "0.80.0",
