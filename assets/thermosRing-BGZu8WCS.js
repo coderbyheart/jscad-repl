@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-B1ILaahc.js";var n=t(),r=e(),{cylinder:i}=n.primitives,{hull:a}=n.hulls,{subtract:o,union:s}=n.booleans,c=72,l=10,u=()=>[o(s(a(i({height:l,radius:46,segments:128}),(0,r.translateX)(56,i({height:l,radius:20,segments:64})))),i({height:l,radius:c/2,segments:128}),(0,r.translateX)(56,o(i({height:l,radius:l,segments:64}))))];export{u as thermosRing};
