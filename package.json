@@ -42,7 +42,7 @@
     "husky": "9.1.7",
     "oxfmt": "0.83.0",
     "typescript": "7.1.2",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "lint-staged": {
     "*.ts": [
