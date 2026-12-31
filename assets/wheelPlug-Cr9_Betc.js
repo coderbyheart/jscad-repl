@@ -1,0 +1,1 @@
+import{a,t}from"./index-BzdvBiWS.js";var n=t(),r=a(),{cylinder:i}=n.primitives,e=(a=25)=>(0,r.subtract)(i({height:a,radius:9,segments:16}),i({height:a,radius:4.9,segments:64}));export{e as wheelPlug};

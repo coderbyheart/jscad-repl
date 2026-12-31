@@ -1,0 +1,1 @@
+import{t}from"./index-BzdvBiWS.js";var e=t(),{cylinder:n}=e.primitives,{translate:r}=e.transforms,{hull:i}=e.hulls,a=({width:t,height:e,thickness:a,borderRadius:o})=>{let s=()=>n({radius:o,height:a,segments:64});return r([-e/2,-t/2,a/2],i([r([o,o,0],s()),r([o,t-o,0],s()),r([e-o,o,0],s()),r([e-o,t-o,0],s())]))};export{a as roundedRect};
